@@ -1,0 +1,3 @@
+# H_S_SIDE — Dependencies
+# Core (required)
+psutil>=5.9.0
