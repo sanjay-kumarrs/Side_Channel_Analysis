@@ -4,7 +4,7 @@ setup(
     name="h_s_side",
     version="1.0.0",
     description="H_S_SIDE — Side-Channel Attack Vector Static Analysis & Detection Tool",
-    author="SwiftSafe",
+    author="Cyber",
     packages=find_packages(),
     python_requires=">=3.8",
     install_requires=[

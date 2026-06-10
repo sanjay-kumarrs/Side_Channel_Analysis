@@ -3,7 +3,7 @@
 <p align="center">
   <strong>🔵 H_S_SIDE v1.0.0</strong><br>
   <em>Comprehensive Static Analysis for Side-Channel Attack Vectors</em><br>
-  <sub>by SwiftSafe</sub>
+  <sub>by Cyber</sub>
 </p>
 
 ---
@@ -313,5 +313,5 @@ For authorized security testing and educational purposes only.
 ---
 
 <p align="center">
-  <strong>H_S_SIDE v1.0.0</strong> | SwiftSafe | Side-Channel Analysis Tool
+  <strong>H_S_SIDE v1.0.0</strong> | Cyber | Side-Channel Analysis Tool
 </p>

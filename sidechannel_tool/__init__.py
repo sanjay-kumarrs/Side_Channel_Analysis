@@ -5,5 +5,5 @@ timing, cache, power, and microarchitectural vulnerabilities.
 """
 
 __version__ = "1.0.0"
-__author__ = "SwiftSafe"
+__author__ = "Cyber"
 __tool_name__ = "H_S_SIDE"

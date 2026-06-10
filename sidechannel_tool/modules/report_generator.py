@@ -277,7 +277,7 @@ def _generate_html_report(report_data, output_path):
 <div class="container">
   <h1>🔵 H_S_SIDE</h1>
   <p class="subtitle">Side-Channel Attack Vector Static Analysis Report</p>
-  <p class="subtitle">Generated: {report_data.get('timestamp', 'Unknown')} | By SwiftSafe</p>
+  <p class="subtitle">Generated: {report_data.get('timestamp', 'Unknown')} | By Cyber</p>
 
   <div class="risk-badge">
     OVERALL RISK LEVEL
@@ -334,7 +334,7 @@ def _generate_html_report(report_data, output_path):
 
     html += f"""
   <div class="footer">
-    <p>H_S_SIDE v{report_data.get('tool_version', '1.0.0')} | Side-Channel Analysis Tool | By SwiftSafe</p>
+    <p>H_S_SIDE v{report_data.get('tool_version', '1.0.0')} | Side-Channel Analysis Tool | By Cyber</p>
     <p>For authorized security testing and educational purposes only.</p>
   </div>
 </div>
